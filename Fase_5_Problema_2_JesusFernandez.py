@@ -10,7 +10,7 @@ productos = [
 ]
 
 def calcular_precio_final(categoria: str, precio_base: int) -> float:
-  return precio_base + (precio_base * 0.15) if categoria == CATEGORIA_CON_DESCUENTO and precio_base > PRECIO_BASE_UMBRAL else precio_base
+  return precio_base - (precio_base * 0.15) if categoria == CATEGORIA_CON_DESCUENTO and precio_base > PRECIO_BASE_UMBRAL else precio_base
 
 print('************* MENU RESTAURANTE ***************')
 print()
